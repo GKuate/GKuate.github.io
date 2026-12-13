@@ -42,3 +42,33 @@ jobs:
           path: .
       - id: deployment
         uses: actions/deploy-pages@v4
+      - name: Vérifier les pages et ressources publiques en HTTPS
+        timeout-minutes: 5
+        run: |
+          python - <<'PY'
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          from time import sleep
+          from urllib.request import urlopen
+          from urllib.error import URLError
+
+          def verify(path):
+              url = "https://gkuate.github.io/" + str(path).removesuffix("index.html")
+              for wait in (0, 5, 15, 30):
+                  sleep(wait)
+                  try:
+                      with urlopen(url, timeout=15) as result:
+                          if result.status == 200 and result.url.startswith("https://") and result.read() == path.read_bytes():
+                              return
+                  except URLError:
+                      pass
+              raise RuntimeError("Réponse inattendue : " + url)
+
+          files = sorted(Path(".").rglob("index.html"))
+          files.extend(Path("assets").glob("*"))
+          files.extend(map(Path, ["aura.css","aura.js","data.js","favicon.svg","robots.txt","sitemap.xml","structured-data.json"]))
+          verify(Path("index.html"))
+          with ThreadPoolExecutor(max_workers=4) as pool:
+              list(pool.map(verify,files))
+          print(len(files), "fichiers vérifiés sur https://gkuate.github.io/")
+          PY
