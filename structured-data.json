@@ -1,0 +1,38 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://gkuate.github.io/#person",
+      "name": "Giovanni Arsène KUATE TAKAM",
+      "givenName": "Giovanni Arsène",
+      "familyName": "KUATE TAKAM",
+      "alternateName": [
+        "Giovanni KUATE"
+      ],
+      "jobTitle": "Étudiant en management stratégique de l’information",
+      "description": "Communication & management stratégique de l’information",
+      "url": "https://gkuate.github.io/",
+      "image": "https://gkuate.github.io/assets/417f4433fad38d74e7b3bdfd.jpg",
+      "knowsAbout": [
+        "Communication",
+        "Management de l’information",
+        "Gestion des connaissances",
+        "Transformation numérique"
+      ],
+      "sameAs": [
+        "https://github.com/GKuate"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://gkuate.github.io/#website",
+      "name": "AURA — Portfolio professionnel",
+      "url": "https://gkuate.github.io/",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://gkuate.github.io/#person"
+      }
+    }
+  ]
+}
