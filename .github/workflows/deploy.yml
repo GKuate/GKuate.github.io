@@ -65,6 +65,7 @@ jobs:
               raise RuntimeError("Réponse inattendue : " + url)
 
           files = sorted(Path(".").rglob("index.html"))
+          files.extend(Path(".").glob("google*.html"))
           files.extend(Path("assets").glob("*"))
           files.extend(map(Path, ["aura.css","aura.js","data.js","favicon.svg","robots.txt","sitemap.xml","structured-data.json"]))
           verify(Path("index.html"))
