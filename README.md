@@ -3,20 +3,18 @@
 **Communication & management stratégique de l’information**  
 Master 2 à l’Université Paris 8 · Île-de-France · Stage de 2 à 6 mois dès mi-janvier 2027
 
-Comment retrouver la bonne version d’un document ou transmettre un savoir-faire quand deux bénévoles ne se croisent jamais ? Ce sont deux des questions que j’explore à Paris 8. Sur [AURA, mon portfolio](https://gkuate.github.io/), je présente mes choix de méthode, mes contributions aux projets collectifs et les livrables que nous avons conçus.
+Sur [AURA](https://gkuate.github.io/), je présente mes travaux en veille, gestion documentaire et maîtrise d’ouvrage, ainsi que mes projets de communication.
 
-## Quatre projets à découvrir
+## Travaux de master
 
-| Projet | Ce que j’ai réalisé |
-| --- | --- |
-| [Bibliothèque Airtable](https://gkuate.github.io/realisations/bibliotheque-airtable-suivre-le-parcours-dun-livre/) | J’ai conçu un catalogue et des formulaires qui permettent de suivre les prêts et les retours tout en conservant l’historique de chaque livre. |
-| [MÉMO’CONSO](https://gkuate.github.io/realisations/memoconso-transmettre-les-savoir-faire/) | À partir de mon expérience à l’ADC Paris Nord-Est, j’ai proposé d’associer des fiches réflexes à des binômes intergénérationnels pour transmettre les savoir-faire. |
-| [RECYCL-HUB](https://gkuate.github.io/realisations/recycl-hub-piloter-un-projet-numerique/) | Chef de projet dans une équipe de quatre, j’ai coordonné notre étude d’un espace numérique de travail et présenté nos recommandations en soutenance. |
-| [RecycLivre](https://gkuate.github.io/realisations/recyclivre-donner-une-seconde-vie-aux-livres/) | En équipe, nous avons conçu une stratégie de communication sur six mois, avec un calendrier éditorial, un budget prévisionnel de 36 000 € HT et des indicateurs de suivi. |
+- [BnF DataLab · L’IA et le métier de veilleur](https://gkuate.github.io/realisations/ia-et-veille-revenir-aux-sources/) — Référent technique d’une équipe de six : quatre corpus et deux cartographies du Web.
+- [Migrations climatiques · Un thésaurus de 200 termes](https://gkuate.github.io/realisations/migrations-climatiques-thesaurus/) — Construction en trinôme d’un référentiel d’indexation et de sa liste hiérarchique.
+- [Bibliothèque Airtable · Suivre le parcours d’un livre](https://gkuate.github.io/realisations/bibliotheque-airtable-suivre-le-parcours-dun-livre/) — Création d’une bibliothèque et automatisation de cinq étapes du prêt.
+- [RECYCL-HUB · Une Digital Workplace augmentée](https://gkuate.github.io/realisations/recycl-hub-piloter-un-projet-numerique/) — Coordination d’une équipe de quatre et comparaison de trois scénarios.
 
 J’ai grandi à Yaoundé. Mes études en Inde et mon parcours en Amérique du Sud m’ont donné l’occasion de passer du français à l’anglais et à l’espagnol au quotidien.
 
-[Explorer mes 30 réalisations](https://gkuate.github.io/projets/) · [LinkedIn](https://www.linkedin.com/in/gkuate) · [giovannikuate@gmail.com](mailto:giovannikuate@gmail.com)
+[Explorer mes 31 réalisations](https://gkuate.github.io/projets/) · [LinkedIn](https://www.linkedin.com/in/gkuate) · [giovannikuate@gmail.com](mailto:giovannikuate@gmail.com)
 
 ## Publication
 
